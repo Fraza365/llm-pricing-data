@@ -1,0 +1,14 @@
+def group_orders_by_customer(orders):
+    """Return a dict mapping customer_id to the total amount they spent."""
+    totals = {}
+    for order in orders:
+        if order.get("status") == "cancelled":
+            continue
+        customer = order["customer_id"]
+        totals[customer] = totals.get(customer, 0) + order["amount"]
+    return dict(sorted(totals.items(), key=lambda kv: kv[1], reverse=True))
+
+
+if __name__ == "__main__":
+    sample = [{"customer_id": 1, "amount": 25.5, "status": "paid"}]
+    print(group_orders_by_customer(sample))

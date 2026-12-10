@@ -1,0 +1,14 @@
+sample,characters,gpt5_o200k_tokens,claude_tokens,claude_vs_gpt5_pct,text_file
+English prose,403,82,116,41,samples/tokenizer-comparison/english-prose.txt
+Markdown docs,419,107,152,42,samples/tokenizer-comparison/markdown-docs.txt
+Python,548,135,212,57,samples/tokenizer-comparison/python.txt
+JavaScript,430,113,171,51,samples/tokenizer-comparison/javascript.txt
+SQL,369,101,192,90,samples/tokenizer-comparison/sql.txt
+JSON,377,137,177,29,samples/tokenizer-comparison/json.txt
+HTML,287,93,132,42,samples/tokenizer-comparison/html.txt
+CSV numbers,247,134,137,2,samples/tokenizer-comparison/csv-numbers.txt
+Spanish,239,47,92,96,samples/tokenizer-comparison/spanish.txt
+Chinese,88,73,98,34,samples/tokenizer-comparison/chinese.txt
+Hindi,186,52,128,146,samples/tokenizer-comparison/hindi.txt
+Urdu,171,60,138,130,samples/tokenizer-comparison/urdu.txt
+Emoji & symbols,82,45,84,87,samples/tokenizer-comparison/emoji-and-symbols.txt

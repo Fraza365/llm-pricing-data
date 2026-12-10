@@ -1,0 +1,12 @@
+{
+  "id": "usr_8f3a2c",
+  "name": "Maria Lopez",
+  "email": "maria.lopez@example.com",
+  "roles": ["admin", "editor"],
+  "settings": { "theme": "dark", "notifications": true, "language": "es" },
+  "last_login": "2026-11-18T09:42:17Z",
+  "projects": [
+    { "id": 101, "title": "Website redesign", "active": true },
+    { "id": 102, "title": "Q4 report", "active": false }
+  ]
+}

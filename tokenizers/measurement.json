@@ -1,0 +1,6 @@
+{
+  "measured": "2026-12-10",
+  "claude": "Anthropic count_tokens API (model claude-opus-5-5); the 8-token message wrapper is subtracted, so counts are for the text alone. All current Claude models return identical counts.",
+  "gpt5": "OpenAI o200k_base encoding (used by every GPT-5 model), counted locally with gpt-tokenizer.",
+  "words": "Whitespace-separated, as word processors count them."
+}

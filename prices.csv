@@ -1,0 +1,21 @@
+id,name,provider,input,output,cached_input,batch_input,batch_output,input_per_1m_words,output_per_1m_words,per_word_is_estimate,scheduled_change_from,scheduled_input,scheduled_output,notes,pricing_page
+claude-fable-5-2,Claude Fable 5.2,Anthropic,8,40,0.2,4,20,13.368,66.84,false,,,,,https://platform.claude.com/docs/en/about-claude/pricing
+claude-opus-5-5,Claude Opus 5.5,Anthropic,4,20,0.2,2,10,6.684,33.42,false,,,,,https://platform.claude.com/docs/en/about-claude/pricing
+claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,2,10,0.1,1,5,3.342,16.71,false,,,,,https://platform.claude.com/docs/en/about-claude/pricing
+claude-haiku-5-5,Claude Haiku 5.5,Anthropic,0.1,0.5,0.01,0.05,0.25,0.1671,0.8355,false,,,,$0.50 / $2.50 above 100K-token prompts,https://platform.claude.com/docs/en/about-claude/pricing
+gpt-6.2-astra,GPT-6.2 Astra,OpenAI,8,40,0.4,4,20,9.136,45.68,true,,,,$16 / $60 above 272K-token prompts,https://developers.openai.com/api/docs/pricing
+gpt-6.2-sol,GPT-6.2 Sol,OpenAI,2,10,0.1,1,5,2.284,11.42,true,,,,$4 / $15 above 272K-token prompts,https://developers.openai.com/api/docs/pricing
+gpt-6.1-sol,GPT-6.1 Sol,OpenAI,2,10,0.1,1,5,2.284,11.42,true,,,,$4 / $15 above 272K-token prompts,https://developers.openai.com/api/docs/pricing
+gpt-6.1-terra,GPT-6.1 Terra,OpenAI,1,5,0.05,0.5,2.5,1.142,5.71,true,,,,$2 / $7.50 above 272K-token prompts,https://developers.openai.com/api/docs/pricing
+gpt-6-astra,GPT-6 Astra,OpenAI,10,50,1,5,25,11.42,57.1,true,,,,$20 / $75 above 272K-token prompts,https://developers.openai.com/api/docs/pricing
+gpt-6-luna,GPT-6 Luna,OpenAI,0.1,0.5,0.01,0.05,0.25,0.1142,0.571,true,,,,$0.20 / $0.75 above 272K-token prompts,https://developers.openai.com/api/docs/pricing
+gpt-5.6-sol,GPT-5.6 Sol,OpenAI,5,30,0.5,2.5,15,5.71,34.26,false,,,,$10 / $45 above 272K-token prompts,https://developers.openai.com/api/docs/pricing
+gpt-5.5,GPT-5.5,OpenAI,5,30,0.5,2.5,15,5.71,34.26,false,,,,$10 / $45 above 272K-token prompts,https://developers.openai.com/api/docs/pricing
+gpt-5.4-mini,GPT-5.4 mini,OpenAI,0.75,4.5,0.075,0.375,2.25,0.8565,5.139,false,,,,,https://developers.openai.com/api/docs/pricing
+gemini-4-carbon,Gemini 4 Carbon,Google,4,20,0.2,2,10,5.72,28.6,true,,,,,https://ai.google.dev/gemini-api/docs/pricing
+gemini-4-neon,Gemini 4 Neon,Google,3,15,0.15,1.5,7.5,4.29,21.45,true,,,,,https://ai.google.dev/gemini-api/docs/pricing
+gemini-4-argon,Gemini 4 Argon,Google,4,20,0.2,2,10,5.72,28.6,true,,,,"Deprecated: routes to Gemini 4 Carbon from Dec 15, 2026",https://ai.google.dev/gemini-api/docs/pricing
+gemini-4-hydrogen,Gemini 4 Hydrogen,Google,1.5,7.5,0.075,0.75,3.75,2.145,10.725,true,,,,,https://ai.google.dev/gemini-api/docs/pricing
+gemini-3.8-flash,Gemini 3.8 Flash,Google,0.75,3.75,0.075,0.375,1.875,1.0725,5.3625,true,2027-01-01,1.5,7.5,,https://ai.google.dev/gemini-api/docs/pricing
+gemini-3.1-pro-preview,Gemini 3.1 Pro (preview),Google,2,12,0.2,1,6,2.86,17.16,true,,,,$4 / $18 above 200K-token prompts,https://ai.google.dev/gemini-api/docs/pricing
+gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,Google,0.25,1.5,0.025,0.125,0.75,0.3575,2.145,true,,,,,https://ai.google.dev/gemini-api/docs/pricing

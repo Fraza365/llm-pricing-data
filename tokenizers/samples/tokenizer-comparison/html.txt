@@ -1,0 +1,8 @@
+<nav class="main-nav" aria-label="Primary">
+  <ul>
+    <li><a href="/" class="active">Home</a></li>
+    <li><a href="/pricing">Pricing</a></li>
+    <li><a href="/docs">Docs</a></li>
+  </ul>
+  <button type="button" class="btn btn-primary" data-action="signup">Sign up free</button>
+</nav>

@@ -1,0 +1,17 @@
+## Installation
+
+Install the package with npm:
+
+```bash
+npm install fast-csv-parser
+```
+
+### Options
+
+| Option | Type | Default | Description |
+|---|---|---|---|
+| `delimiter` | string | `,` | Character between fields |
+| `header` | boolean | `true` | Treat the first row as column names |
+| `trim` | boolean | `false` | Remove whitespace around values |
+
+> **Note:** large files are streamed, so memory use stays flat.

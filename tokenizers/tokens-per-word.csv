@@ -1,0 +1,12 @@
+sample,words,characters,gpt5_o200k_tokens,claude_tokens,gpt5_per_1k_words,claude_per_1k_words,text_file
+Fiction,180,1016,214,311,1189,1728,samples/tokens-per-word/fiction.txt
+News report,176,1068,200,294,1136,1670,samples/tokens-per-word/news-report.txt
+Business email,177,990,199,301,1124,1701,samples/tokens-per-word/business-email.txt
+Technical docs,183,1056,206,276,1126,1508,samples/tokens-per-word/technical-docs.txt
+Casual chat,174,905,189,262,1086,1506,samples/tokens-per-word/casual-chat.txt
+Academic,163,1164,194,316,1190,1939,samples/tokens-per-word/academic.txt
+Spanish,125,676,157,276,1256,2208,samples/tokens-per-word/spanish.txt
+French,119,701,168,289,1412,2429,samples/tokens-per-word/french.txt
+German,123,729,176,339,1431,2756,samples/tokens-per-word/german.txt
+Hindi,98,431,151,303,1541,3092,samples/tokens-per-word/hindi.txt
+Urdu,100,437,153,347,1530,3470,samples/tokens-per-word/urdu.txt
