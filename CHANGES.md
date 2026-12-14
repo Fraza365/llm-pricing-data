@@ -5,6 +5,8 @@ entries before the first sync were recorded by hand from the providers’ pricin
 Prices are USD per 1M input / output tokens.
 
 <!-- changes:start -->
+- 2026-12-14: Added GPT-6.3 Astra (OpenAI): $8 / $40
+- 2026-12-14: Removed Gemini 4 Argon (Google)
 - 2026-12-01: Gemini 4 Carbon: $2 / $10 → $4 / $20
 - 2026-12-01: Gemini 4 Argon: $2 / $10 → $4 / $20; deprecated, requests route to Gemini 4 Carbon from 2026-12-15
 - 2026-12-01: GPT-5.6 Sol: promotional pricing ended, $4 / $20 → $5 / $30

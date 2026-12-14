@@ -17,7 +17,7 @@ Those prices are re-checked automatically against each provider’s official pri
 ## Current prices
 
 <!-- prices:start -->
-Prices in USD per 1M tokens, standard tier. Last checked against the official pricing pages: **2026-12-10**.
+Prices in USD per 1M tokens, standard tier. Last checked against the official pricing pages: **2026-12-14**.
 
 | Model | Provider | Input | Output | Cached input | Output per 1M words | Scheduled change |
 |---|---|---:|---:|---:|---:|---|
@@ -25,6 +25,7 @@ Prices in USD per 1M tokens, standard tier. Last checked against the official pr
 | Claude Opus 5.5 | Anthropic | $4 | $20 | $0.20 | $33.42 |  |
 | Claude Sonnet 5.5 | Anthropic | $2 | $10 | $0.10 | $16.71 |  |
 | Claude Haiku 5.5 | Anthropic | $0.10 | $0.50 | $0.01 | $0.84 |  |
+| GPT-6.3 Astra | OpenAI | $8 | $40 | $0.40 | ≈$45.68 |  |
 | GPT-6.2 Astra | OpenAI | $8 | $40 | $0.40 | ≈$45.68 |  |
 | GPT-6.2 Sol | OpenAI | $2 | $10 | $0.10 | ≈$11.42 |  |
 | GPT-6.1 Sol | OpenAI | $2 | $10 | $0.10 | ≈$11.42 |  |
@@ -36,7 +37,6 @@ Prices in USD per 1M tokens, standard tier. Last checked against the official pr
 | GPT-5.4 mini | OpenAI | $0.75 | $4.50 | $0.075 | $5.14 |  |
 | Gemini 4 Carbon | Google | $4 | $20 | $0.20 | ≈$28.60 |  |
 | Gemini 4 Neon | Google | $3 | $15 | $0.15 | ≈$21.45 |  |
-| Gemini 4 Argon | Google | $4 | $20 | $0.20 | ≈$28.60 |  |
 | Gemini 4 Hydrogen | Google | $1.50 | $7.50 | $0.075 | ≈$10.72 |  |
 | Gemini 3.8 Flash | Google | $0.75 | $3.75 | $0.075 | ≈$5.36 | $1.50 / $7.50 from 2027-01-01 |
 | Gemini 3.1 Pro (preview) | Google | $2 | $12 | $0.20 | ≈$17.16 |  |

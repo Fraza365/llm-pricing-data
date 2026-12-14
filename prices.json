@@ -7,7 +7,7 @@
   "attribution": "boring-web.com",
   "currency": "USD",
   "unit": "per 1M tokens",
-  "prices_checked": "2026-12-10",
+  "prices_checked": "2026-12-14",
   "tokens_per_1k_english_words": {
     "openai": {
       "tokens": 1142,
@@ -90,6 +90,23 @@
       "notes": "$0.50 / $2.50 above 100K-token prompts",
       "scheduled_change": null,
       "pricing_page": "https://platform.claude.com/docs/en/about-claude/pricing"
+    },
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "provider": "OpenAI",
+      "input": 8,
+      "output": 40,
+      "cached_input": 0.4,
+      "batch_input": 4,
+      "batch_output": 20,
+      "input_per_1m_words": 9.136,
+      "output_per_1m_words": 45.68,
+      "per_word_is_estimate": true,
+      "tokenizer_public": false,
+      "notes": "$16 / $60 above 272K-token prompts",
+      "scheduled_change": null,
+      "pricing_page": "https://developers.openai.com/api/docs/pricing"
     },
     {
       "id": "gpt-6.2-astra",
@@ -275,23 +292,6 @@
       "per_word_is_estimate": true,
       "tokenizer_public": false,
       "notes": null,
-      "scheduled_change": null,
-      "pricing_page": "https://ai.google.dev/gemini-api/docs/pricing"
-    },
-    {
-      "id": "gemini-4-argon",
-      "name": "Gemini 4 Argon",
-      "provider": "Google",
-      "input": 4,
-      "output": 20,
-      "cached_input": 0.2,
-      "batch_input": 2,
-      "batch_output": 10,
-      "input_per_1m_words": 5.72,
-      "output_per_1m_words": 28.6,
-      "per_word_is_estimate": true,
-      "tokenizer_public": false,
-      "notes": "Deprecated: routes to Gemini 4 Carbon from Dec 15, 2026",
       "scheduled_change": null,
       "pricing_page": "https://ai.google.dev/gemini-api/docs/pricing"
     },
