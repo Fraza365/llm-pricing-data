@@ -15,6 +15,7 @@ gpt-5.5,GPT-5.5,OpenAI,5,30,0.5,2.5,15,5.71,34.26,false,,,,$10 / $45 above 272K-
 gpt-5.4-mini,GPT-5.4 mini,OpenAI,0.75,4.5,0.075,0.375,2.25,0.8565,5.139,false,,,,,https://developers.openai.com/api/docs/pricing
 gemini-4-carbon,Gemini 4 Carbon,Google,4,20,0.2,2,10,5.72,28.6,true,,,,,https://aistudio.google.com/docs/pricing
 gemini-4-neon,Gemini 4 Neon,Google,3,15,0.15,1.5,7.5,4.29,21.45,true,,,,,https://aistudio.google.com/docs/pricing
+gemini-helium,Gemini Helium,Google,1.5,7.5,0.075,0.75,3.75,2.145,10.725,true,,,,,https://aistudio.google.com/docs/pricing
 gemini-4-hydrogen,Gemini 4 Hydrogen,Google,1.5,7.5,0.075,0.75,3.75,2.145,10.725,true,,,,,https://aistudio.google.com/docs/pricing
 gemini-3.8-flash,Gemini 3.8 Flash,Google,0.75,3.75,0.075,0.375,1.875,1.0725,5.3625,true,2027-01-01,1.5,7.5,,https://aistudio.google.com/docs/pricing
 gemini-3.1-pro-preview,Gemini 3.1 Pro (preview),Google,2,12,0.2,1,6,2.86,17.16,true,,,,$4 / $18 above 200K-token prompts,https://aistudio.google.com/docs/pricing

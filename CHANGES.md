@@ -5,6 +5,7 @@ entries before the first sync were recorded by hand from the providers’ pricin
 Prices are USD per 1M input / output tokens.
 
 <!-- changes:start -->
+- 2026-12-20: Added Gemini Helium (Google): $1.50 / $7.50
 - 2026-12-14: Added GPT-6.3 Astra (OpenAI): $8 / $40
 - 2026-12-14: Removed Gemini 4 Argon (Google)
 - 2026-12-01: Gemini 4 Carbon: $2 / $10 → $4 / $20

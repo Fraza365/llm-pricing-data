@@ -7,7 +7,7 @@
   "attribution": "boring-web.com",
   "currency": "USD",
   "unit": "per 1M tokens",
-  "prices_checked": "2026-12-14",
+  "prices_checked": "2026-12-19",
   "tokens_per_1k_english_words": {
     "openai": {
       "tokens": 1142,
@@ -289,6 +289,23 @@
       "batch_output": 7.5,
       "input_per_1m_words": 4.29,
       "output_per_1m_words": 21.45,
+      "per_word_is_estimate": true,
+      "tokenizer_public": false,
+      "notes": null,
+      "scheduled_change": null,
+      "pricing_page": "https://aistudio.google.com/docs/pricing"
+    },
+    {
+      "id": "gemini-helium",
+      "name": "Gemini Helium",
+      "provider": "Google",
+      "input": 1.5,
+      "output": 7.5,
+      "cached_input": 0.075,
+      "batch_input": 0.75,
+      "batch_output": 3.75,
+      "input_per_1m_words": 2.145,
+      "output_per_1m_words": 10.725,
       "per_word_is_estimate": true,
       "tokenizer_public": false,
       "notes": null,
