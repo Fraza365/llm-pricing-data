@@ -1,5 +1,7 @@
 id,name,provider,input,output,cached_input,batch_input,batch_output,input_per_1m_words,output_per_1m_words,per_word_is_estimate,scheduled_change_from,scheduled_input,scheduled_output,notes,pricing_page
 claude-fable-5-2,Claude Fable 5.2,Anthropic,8,40,0.2,4,20,13.368,66.84,false,,,,,https://platform.claude.com/docs/en/about-claude/pricing
+claude-opus-5-6,Claude Opus 5.6,Anthropic,4,20,0.2,2,10,6.684,33.42,false,,,,,https://platform.claude.com/docs/en/about-claude/pricing
+claude-sonnet-5-6,Claude Sonnet 5.6,Anthropic,2,10,0.1,1,5,3.342,16.71,false,,,,,https://platform.claude.com/docs/en/about-claude/pricing
 claude-opus-5-5,Claude Opus 5.5,Anthropic,4,20,0.2,2,10,6.684,33.42,false,,,,,https://platform.claude.com/docs/en/about-claude/pricing
 claude-sonnet-5-5,Claude Sonnet 5.5,Anthropic,2,10,0.1,1,5,3.342,16.71,false,,,,,https://platform.claude.com/docs/en/about-claude/pricing
 claude-haiku-5-5,Claude Haiku 5.5,Anthropic,0.1,0.5,0.01,0.05,0.25,0.1671,0.8355,false,,,,$0.50 / $2.50 above 100K-token prompts,https://platform.claude.com/docs/en/about-claude/pricing

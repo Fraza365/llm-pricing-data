@@ -5,6 +5,8 @@ entries before the first sync were recorded by hand from the providers’ pricin
 Prices are USD per 1M input / output tokens.
 
 <!-- changes:start -->
+- 2026-12-23: Added Claude Opus 5.6 (Anthropic): $4 / $20
+- 2026-12-23: Added Claude Sonnet 5.6 (Anthropic): $2 / $10
 - 2026-12-20: Added Gemini Helium (Google): $1.50 / $7.50
 - 2026-12-14: Added GPT-6.3 Astra (OpenAI): $8 / $40
 - 2026-12-14: Removed Gemini 4 Argon (Google)

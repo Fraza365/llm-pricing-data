@@ -17,11 +17,13 @@ Those prices are re-checked automatically against each provider’s official pri
 ## Current prices
 
 <!-- prices:start -->
-Prices in USD per 1M tokens, standard tier. Last checked against the official pricing pages: **2026-12-19**.
+Prices in USD per 1M tokens, standard tier. Last checked against the official pricing pages: **2026-12-22**.
 
 | Model | Provider | Input | Output | Cached input | Output per 1M words | Scheduled change |
 |---|---|---:|---:|---:|---:|---|
 | Claude Fable 5.2 | Anthropic | $8 | $40 | $0.20 | $66.84 |  |
+| Claude Opus 5.6 | Anthropic | $4 | $20 | $0.20 | $33.42 |  |
+| Claude Sonnet 5.6 | Anthropic | $2 | $10 | $0.10 | $16.71 |  |
 | Claude Opus 5.5 | Anthropic | $4 | $20 | $0.20 | $33.42 |  |
 | Claude Sonnet 5.5 | Anthropic | $2 | $10 | $0.10 | $16.71 |  |
 | Claude Haiku 5.5 | Anthropic | $0.10 | $0.50 | $0.01 | $0.84 |  |
